@@ -1,19 +1,18 @@
-1. [LT3652](http://www.linear.com/product/LT3652) 
-
+### [LT3652](http://www.linear.com/product/LT3652) 
 * MPPT tracking
 * Input voltage range 4.95-32 V (can be powered with standard 12 V solar panels, car batteries, etc.)
 * DFN12/MSOP-12 package (difficult to solder)
 * price: about 3.7 Euro each (qty: 100)
 
 
-2. [LTC4156](http://www.linear.com/product/LTC4156) 
+### [LTC4156](http://www.linear.com/product/LTC4156) 
 
 * provides a +5V output (no additional DC/DC converter required)
 * 15 W, I2C controlled
 * two inputs
 * price: about 3.7 Euro each (qty: 100)
 
-3. [CN3722](http://www.consonance-elec.com/seriesCN3722-E.html)
+### [CN3722](http://www.consonance-elec.com/seriesCN3722-E.html)
 
 * input voltage: 7.5 to 28 V
 * up to 5A charge currents
@@ -21,7 +20,7 @@
 * designed for solar applications
 * RoHS/Pb free available (according to website)
 
-4. [CN3063](http://www.consonance-elec.com/seriesCN3063-E.html)
+### [CN3063](http://www.consonance-elec.com/seriesCN3063-E.html)
 
 * input voltage: up to 6 V
 * charge current: up to 600 mA
@@ -30,7 +29,7 @@
 * SOP8-package (easy to solder)
 * Pb free available (according to website)
 
-5. [CN3065](http://www.consonance-elec.com/seriesCN3065-E.html)
+### [CN3065](http://www.consonance-elec.com/seriesCN3065-E.html)
 
 * input voltage: 4.4-6 V
 * charge current: up to 1000 mA
