@@ -58,7 +58,7 @@ cell. There are other solutions for micro power energy harvesting which I didn't
 * price: about 2 USD (1000 pcs)
 *
 
-### [SPV1040](http://www.st.com/jp/analog/product/251161.jsp)
+### [SPV1040](https://www.st.com/en/power-management/spv1040.html)
 * MPPT DC/DC converter building block
 * works even with single cells (starting at 0.3 V)
 * looks like a great building block; contains constant current/constant voltage regulation loops
