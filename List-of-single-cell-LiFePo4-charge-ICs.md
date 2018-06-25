@@ -10,7 +10,7 @@ cell. There are other solutions for micro power energy harvesting which I didn't
 
 
 ### [LTC4156](http://www.linear.com/product/LTC4156) 
-
+* input voltage: 4.35 to 5.5 V
 * provides a +5V output (no additional DC/DC converter required)
 * 15 W, I2C controlled
 * two inputs
@@ -26,7 +26,7 @@ cell. There are other solutions for micro power energy harvesting which I didn't
 
 ### [CN3063](http://www.consonance-elec.com/seriesCN3063-E.html)
 
-* input voltage: up to 6 V
+* input voltage: 4.4 to 6 V
 * charge current: up to 600 mA
 * linear charger
 * designed for solar applications
